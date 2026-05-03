@@ -1,0 +1,17 @@
+{
+  "name": "taskflow-mern",
+  "version": "1.0.0",
+  "description": "MERN Stack Project & Task Manager with RBAC",
+  "scripts": {
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "install:backend": "cd backend && npm install",
+    "install:frontend": "cd frontend && npm install",
+    "install:all": "npm run install:backend && npm run install:frontend",
+    "build": "npm run install:all && cd frontend && npm run build",
+    "start": "cd backend && node server.js"
+  },
+  "keywords": ["mern", "task-management", "rbac"],
+  "author": "",
+  "license": "ISC"
+}
