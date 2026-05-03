@@ -1,20 +1,6 @@
-<div align="center">
-
-<img src="frontend/src/assets/logo.png" alt="TaskFlow Logo" width="80" />
-
-# TaskFlow
+# Team Task Manager
 
 **A full-stack team task & project management platform built with the MERN stack.**
-
-[![MongoDB](https://img.shields.io/badge/MongoDB-Atlas-47A248?style=flat&logo=mongodb&logoColor=white)](https://www.mongodb.com/atlas)
-[![Express](https://img.shields.io/badge/Express-5.x-000000?style=flat&logo=express&logoColor=white)](https://expressjs.com/)
-[![React](https://img.shields.io/badge/React-19-61DAFB?style=flat&logo=react&logoColor=black)](https://react.dev/)
-[![Node.js](https://img.shields.io/badge/Node.js-LTS-339933?style=flat&logo=node.js&logoColor=white)](https://nodejs.org/)
-[![TailwindCSS](https://img.shields.io/badge/TailwindCSS-3.x-38B2AC?style=flat&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
-
-[Live Demo](#) · [Report Bug](https://github.com/YOUR_USERNAME/ethara-assignment/issues) · [Request Feature](https://github.com/YOUR_USERNAME/ethara-assignment/issues)
-
-</div>
 
 ---
 
@@ -32,35 +18,31 @@
 
 ---
 
-## 🖼️ Screenshots
-
-> *(Add screenshots here once deployed)*
-
----
-
 ## 🛠️ Tech Stack
 
 ### Backend
-| Tech | Purpose |
-|---|---|
-| **Node.js** | Runtime environment |
-| **Express 5** | REST API framework |
-| **MongoDB Atlas** | Cloud database |
-| **Mongoose** | ODM for MongoDB |
-| **JSON Web Tokens** | Authentication (access + refresh tokens) |
-| **bcryptjs** | Password hashing |
-| **express-validator** | Request input validation |
+
+| Tech                  | Purpose                                  |
+| --------------------- | ---------------------------------------- |
+| **Node.js**           | Runtime environment                      |
+| **Express 5**         | REST API framework                       |
+| **MongoDB Atlas**     | Cloud database                           |
+| **Mongoose**          | ODM for MongoDB                          |
+| **JSON Web Tokens**   | Authentication (access + refresh tokens) |
+| **bcryptjs**          | Password hashing                         |
+| **express-validator** | Request input validation                 |
 
 ### Frontend
-| Tech | Purpose |
-|---|---|
-| **React 19** | UI framework |
-| **React Router v6** | Client-side routing |
-| **Tailwind CSS v3** | Utility-first styling |
-| **Axios** | HTTP client with interceptors |
-| **react-hot-toast** | Toast notifications |
-| **react-icons** | Icon library |
-| **Vite** | Lightning-fast dev server & bundler |
+
+| Tech                | Purpose                             |
+| ------------------- | ----------------------------------- |
+| **React 19**        | UI framework                        |
+| **React Router v6** | Client-side routing                 |
+| **Tailwind CSS v3** | Utility-first styling               |
+| **Axios**           | HTTP client with interceptors       |
+| **react-hot-toast** | Toast notifications                 |
+| **react-icons**     | Icon library                        |
+| **Vite**            | Lightning-fast dev server & bundler |
 
 ---
 
@@ -94,16 +76,19 @@ ethara-assignment/
 ## 🚀 Getting Started
 
 ### Prerequisites
+
 - [Node.js](https://nodejs.org/) v18+
 - A [MongoDB Atlas](https://www.mongodb.com/atlas) account (free tier works great)
 
 ### 1. Clone the Repository
+
 ```bash
 git clone https://github.com/YOUR_USERNAME/ethara-assignment.git
 cd ethara-assignment
 ```
 
 ### 2. Install Dependencies
+
 ```bash
 npm run install:all
 ```
@@ -111,6 +96,7 @@ npm run install:all
 ### 3. Configure Environment Variables
 
 Create a `.env` file inside the `backend/` directory:
+
 ```env
 PORT=5000
 MONGO_URI=your_mongodb_atlas_connection_string
@@ -140,37 +126,41 @@ Then open your browser and navigate to **http://localhost:5173**.
 ## 🔌 API Endpoints
 
 ### Auth
-| Method | Endpoint | Description |
-|---|---|---|
-| `POST` | `/api/auth/signup` | Register a new user |
-| `POST` | `/api/auth/login` | Log in and receive tokens |
-| `POST` | `/api/auth/logout` | Invalidate refresh token |
-| `GET` | `/api/auth/me` | Get current user details |
-| `POST` | `/api/auth/refresh` | Refresh access token |
+
+| Method | Endpoint            | Description               |
+| ------ | ------------------- | ------------------------- |
+| `POST` | `/api/auth/signup`  | Register a new user       |
+| `POST` | `/api/auth/login`   | Log in and receive tokens |
+| `POST` | `/api/auth/logout`  | Invalidate refresh token  |
+| `GET`  | `/api/auth/me`      | Get current user details  |
+| `POST` | `/api/auth/refresh` | Refresh access token      |
 
 ### Projects
-| Method | Endpoint | Description |
-|---|---|---|
-| `GET` | `/api/projects` | Get all user's projects |
-| `POST` | `/api/projects` | Create a new project |
-| `GET` | `/api/projects/:id` | Get a single project |
-| `PUT` | `/api/projects/:id` | Update a project |
-| `DELETE` | `/api/projects/:id` | Delete a project (Admin only) |
-| `POST` | `/api/projects/:id/members` | Add a member by email |
-| `DELETE` | `/api/projects/:id/members/:userId` | Remove a member |
+
+| Method   | Endpoint                            | Description                   |
+| -------- | ----------------------------------- | ----------------------------- |
+| `GET`    | `/api/projects`                     | Get all user's projects       |
+| `POST`   | `/api/projects`                     | Create a new project          |
+| `GET`    | `/api/projects/:id`                 | Get a single project          |
+| `PUT`    | `/api/projects/:id`                 | Update a project              |
+| `DELETE` | `/api/projects/:id`                 | Delete a project (Admin only) |
+| `POST`   | `/api/projects/:id/members`         | Add a member by email         |
+| `DELETE` | `/api/projects/:id/members/:userId` | Remove a member               |
 
 ### Tasks
-| Method | Endpoint | Description |
-|---|---|---|
-| `GET` | `/api/projects/:projectId/tasks` | Get all tasks in a project |
-| `POST` | `/api/projects/:projectId/tasks` | Create a new task |
-| `PUT` | `/api/projects/:projectId/tasks/:taskId` | Update a task |
-| `DELETE` | `/api/projects/:projectId/tasks/:taskId` | Delete a task |
+
+| Method   | Endpoint                                 | Description                |
+| -------- | ---------------------------------------- | -------------------------- |
+| `GET`    | `/api/projects/:projectId/tasks`         | Get all tasks in a project |
+| `POST`   | `/api/projects/:projectId/tasks`         | Create a new task          |
+| `PUT`    | `/api/projects/:projectId/tasks/:taskId` | Update a task              |
+| `DELETE` | `/api/projects/:projectId/tasks/:taskId` | Delete a task              |
 
 ### Dashboard
-| Method | Endpoint | Description |
-|---|---|---|
-| `GET` | `/api/dashboard` | Get aggregated stats for the logged-in user |
+
+| Method | Endpoint         | Description                                 |
+| ------ | ---------------- | ------------------------------------------- |
+| `GET`  | `/api/dashboard` | Get aggregated stats for the logged-in user |
 
 ---
 
@@ -207,7 +197,3 @@ Contributions are welcome! Feel free to open an issue or submit a pull request.
 Distributed under the MIT License. See `LICENSE` for more information.
 
 ---
-
-<div align="center">
-  Made with ❤️ using the MERN stack
-</div>
